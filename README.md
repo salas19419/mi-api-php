@@ -64,5 +64,5 @@ API REST completa para gestión de productos de restaurante, construida con **Co
 
 1. Clonar el repositorio:
 ```bash
-git clone https://github.com/TU-USUARIO/mi-api-php.git
+git clone https://github.com/salas19419/mi-api-php.git
 cd mi-api-php
